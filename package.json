@@ -1,0 +1,17 @@
+{
+  "name": "lacunas-de-primos",
+  "version": "1.0.0",
+  "description": "As lacunas entre primos ate 10^10 numa passada so: os 35 recordes batendo com a OEIS, a lacuna 6 campea desde 947 e a razao de Cramer abaixo de 0,74",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test testes/*.test.js",
+    "medir": "node ferramentas/medidor.js"
+  },
+  "license": "MIT",
+  "private": false
+}
